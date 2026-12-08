@@ -150,7 +150,7 @@ me.say_hi()
 
 ### ![Languages / Языки](assets/headings/languages.svg)
 
-<img src="https://skillicons.dev/icons?i=python,js,cs,cpp,html,css&theme=dark&perline=6" />
+<img src="https://skillicons.dev/icons?i=python,js,cpp,html,css&theme=dark&perline=6" />
 
 <br/><br/>
 
@@ -192,7 +192,6 @@ me.say_hi()
 | **Redis** | Intermediate | `████████████░░░░░░░░` **60%** |
 | **aiogram** | Intermediate | `████████████░░░░░░░░` **60%** |
 | **React** | Intermediate | `████████████░░░░░░░░` **60%** |
-| **C#** | Basic | `██████████░░░░░░░░░░` **50%** |
 | **C++** | Basic | `██████████░░░░░░░░░░` **50%** |
 | **Linux** | Basic | `████████░░░░░░░░░░░░` **40%** |
 | **Docker** | Basic | `████████░░░░░░░░░░░░` **40%** |
